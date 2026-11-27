@@ -1,6 +1,4 @@
-sim.out
+obj/
 *.vcd
-*.out
 SPEC.md
-EOF
 .DS_Store
